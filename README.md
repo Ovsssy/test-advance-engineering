@@ -8,11 +8,21 @@
 npm install
 ```
 
+### Запуск json-server
+
+```
+npm run serve:mock
+```
+
+####
+Если у вас сервер запускается не на 3000, зайдите в main.service.ts и измените baseURL
+
 ### Запуск проекта
 
 ```
 npm run dev
 ```
+
 
 ### Компиляция проекта
 

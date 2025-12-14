@@ -21,7 +21,7 @@ export const useAuthStore = defineStore('auth', {
         async login(userName: string, password: string): Promise<User | null> {
             try {
                 // POST /login имитируем
-                const response = await api.post('/login', { user: userName, password })
+                const response = await api.post('/users', { user: userName, password })
                 // На json-server вернётся 404, поэтому дальше идёт catch
                 return response.data.user || null
             } catch (error) {

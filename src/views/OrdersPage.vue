@@ -139,7 +139,7 @@ onMounted(fetchOrders)
             <td>{{ order.comment || '-' }}</td>
             <td v-if="isAdmin">
               <div class="orders-table_buttons-wrapper">
-                <Button v-if="order.status === 'Выполнен'"  variant="delete" @click="deleteOrder(order)">Удалить</Button>
+                <Button variant="delete" @click="deleteOrder(order)">Удалить</Button>
               </div>
             </td>
           </tr>
