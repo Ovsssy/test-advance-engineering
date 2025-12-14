@@ -1,0 +1,31 @@
+{
+  "name": "test-advance-engeneering",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve:mock": "json-server --watch db.json --port 3001"
+  },
+  "dependencies": {
+    "@vueuse/core": "^13.1.0",
+    "axios": "^1.13.2",
+    "json-server": "^0.17.3",
+    "pinia": "^3.0.1",
+    "swiper": "^11.2.6",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.2",
+    "@vitejs/plugin-vue": "^5.2.3",
+    "sass-embedded": "^1.87.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "vite": "^6.2.4",
+    "vite-plugin-vue-devtools": "^7.7.2",
+    "vue-tsc": "^3.1.8"
+  }
+}
